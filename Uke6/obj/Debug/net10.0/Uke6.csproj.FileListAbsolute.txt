@@ -1,0 +1,14 @@
+C:\Users\User1\source\repos\Uke6\Uke6\bin\Debug\net10.0\Uke6.exe
+C:\Users\User1\source\repos\Uke6\Uke6\bin\Debug\net10.0\Uke6.deps.json
+C:\Users\User1\source\repos\Uke6\Uke6\bin\Debug\net10.0\Uke6.runtimeconfig.json
+C:\Users\User1\source\repos\Uke6\Uke6\bin\Debug\net10.0\Uke6.dll
+C:\Users\User1\source\repos\Uke6\Uke6\bin\Debug\net10.0\Uke6.pdb
+C:\Users\User1\source\repos\Uke6\Uke6\obj\Debug\net10.0\Uke6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User1\source\repos\Uke6\Uke6\obj\Debug\net10.0\Uke6.AssemblyInfoInputs.cache
+C:\Users\User1\source\repos\Uke6\Uke6\obj\Debug\net10.0\Uke6.AssemblyInfo.cs
+C:\Users\User1\source\repos\Uke6\Uke6\obj\Debug\net10.0\Uke6.csproj.CoreCompileInputs.cache
+C:\Users\User1\source\repos\Uke6\Uke6\obj\Debug\net10.0\Uke6.dll
+C:\Users\User1\source\repos\Uke6\Uke6\obj\Debug\net10.0\refint\Uke6.dll
+C:\Users\User1\source\repos\Uke6\Uke6\obj\Debug\net10.0\Uke6.pdb
+C:\Users\User1\source\repos\Uke6\Uke6\obj\Debug\net10.0\Uke6.genruntimeconfig.cache
+C:\Users\User1\source\repos\Uke6\Uke6\obj\Debug\net10.0\ref\Uke6.dll
