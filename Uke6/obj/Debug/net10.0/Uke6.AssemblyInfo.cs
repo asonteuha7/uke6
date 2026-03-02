@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Uke6")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3a2c1e4322c8b801edee32678aebc6af86d3ad4a")]
 [assembly: System.Reflection.AssemblyProductAttribute("Uke6")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Uke6")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
